@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Default = boutique light mode */
+  body {
+    @apply font-sans antialiased transition-colors duration-300 ease-in-out bg-light-50 text-[#1a1210];
+  }
+
+  /* Dark mode = espresso boutique */
+  .dark body {
+    @apply bg-dark-950 text-zinc-50;
+  }
+}
